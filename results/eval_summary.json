@@ -1,0 +1,28 @@
+{
+  "run_time": "2026-12-01 16:43:58 KST",
+  "model_type": "DecisionTreeClassifier(max_depth=2)",
+  "cloud_info": {
+    "service": "Google Colab",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "cloud_region": "US / Iowa / Council Bluffs",
+    "org": "AS396982 Google LLC"
+  },
+  "raw_rows": 344,
+  "clean_rows": 342,
+  "train_rows": 273,
+  "test_rows": 69,
+  "baseline_accuracy": 0.4348,
+  "model_accuracy": 0.9855,
+  "wrong_count": 1,
+  "sample_wrong_case": {
+    "bill_length_mm": 43.2,
+    "bill_depth_mm": 16.6,
+    "flipper_length_mm": 187.0,
+    "body_mass_g": 2900.0,
+    "actual": "Chinstrap",
+    "predicted": "Adelie"
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n      Adelie       0.97      1.00      0.98        30\n   Chinstrap       1.00      0.93      0.96        14\n      Gentoo       1.00      1.00      1.00        25\n\n    accuracy                           0.99        69\n   macro avg       0.99      0.98      0.98        69\nweighted avg       0.99      0.99      0.99        69\n"
+}
