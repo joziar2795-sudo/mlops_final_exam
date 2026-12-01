@@ -55,3 +55,10 @@
 ## 8. 참고 자료 및 본인 구현 부분
 - **참고 자료**: `mwaskom/seaborn-data` Palmer Penguins 데이터셋, `scikit-learn` 공식 문서
 - **본인 구현**: 데이터 정제 및 학습/평가 스크립트(`src/train_and_eval.py`), 입력 검증 및 실행 로그 저장 스크립트(`src/predict.py`), 오류 재현·복구 및 재실행 검증
+## 9. 새 폴더 재실행 검증 및 자원 정리 결과
+- **대상 커밋**: `02eed45`
+- **재실행 환경**: Google Colab 새 폴더(`/content/repro_check/mlops_final_exam`), `Python 3.13.18`, `scikit-learn 1.6.1`, `pandas 2.2.3`, `joblib 1.6.0`
+- **재실행 결과** (`2026-12-01 16:51:41 KST`):
+  - `src/train_and_eval.py`: 기준 모델 `0.4348` / 내 모델 `0.9855` (오답 1건) 동일하게 재현됨
+  - `src/predict.py`: `SUCCESS` (`Adelie`, 확률 `0.9664`) 정상 출력 확인
+- **자원 정리 후 상태 조회**: `rm -rf`로 `/content/mlops_project`, `/content/mlops_project.zip`, `/content/repro_check` 삭제 후 `ls -la /content` 조회 시 기본 폴더(`.config`, `sample_data`)만 남은 것을 확인했고, Colab `런타임 연결 해제 및 삭제`로 VM 자원을 최종 정리했습니다.
